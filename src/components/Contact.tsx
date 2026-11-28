@@ -125,7 +125,7 @@ const Contact = () => {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/20 rounded-full blur-3xl" />
       </div>
 
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-primary-light to-accent bg-clip-text text-transparent">
             Get In Touch
@@ -135,7 +135,7 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-5 gap-8 max-w-7xl mx-auto">
+        <div className="grid lg:grid-cols-5 gap-8 max-w-[1600px] mx-auto">
           {/* Contact Info Sidebar */}
           <div className="lg:col-span-2 space-y-6 animate-fade-in">
             {/* Contact Information Card */}

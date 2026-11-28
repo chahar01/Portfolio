@@ -21,7 +21,7 @@ const Hero = () => {
       <div className="absolute top-20 right-20 w-32 h-32 bg-accent/20 rounded-full blur-3xl animate-float"></div>
       <div className="absolute bottom-20 left-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl animate-float" style={{ animationDelay: "1s" }}></div>
       
-      <div className="container mx-auto px-6 py-20 relative z-10">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12 py-20 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-fade-in">
             <div className="inline-block">

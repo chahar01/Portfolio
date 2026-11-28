@@ -5,7 +5,7 @@ const Footer = () => {
 
   return (
     <footer className="bg-secondary/30 py-12 border-t border-border">
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="flex flex-col items-center space-y-6">
           <div className="flex gap-6">
             <a

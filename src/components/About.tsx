@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { GraduationCap, Target, Download, FileText, MapPin, Calendar, Award } from "lucide-react";
+import { GraduationCap, Target, Download, MapPin, Calendar, Award } from "lucide-react";
 
 const About = () => {
   const education = [
@@ -29,7 +29,7 @@ const About = () => {
 
   return (
     <section id="about" className="py-20 bg-secondary/30">
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             About <span className="text-primary">Me</span>
@@ -45,19 +45,13 @@ const About = () => {
             >
               <a href={`${import.meta.env.BASE_URL}Rahul_Kumar_Resume.pdf`} download="Rahul_Kumar_Resume.pdf">
                 <Download className="w-4 h-4 mr-2" />
-                Download PDF
-              </a>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href={`${import.meta.env.BASE_URL}Rahul_Kumar_Resume.docx`} download="Rahul_Kumar_Resume.docx">
-                <FileText className="w-4 h-4 mr-2" />
-                Download DOCX
+                Download CV
               </a>
             </Button>
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-12 max-w-[1600px] mx-auto">
           <Card className="p-8 shadow-medium hover:shadow-accent transition-shadow duration-300 animate-slide-up">
             <div className="flex items-center gap-3 mb-6">
               <div className="p-3 bg-primary/10 rounded-lg">

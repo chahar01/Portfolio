@@ -3,14 +3,14 @@ import { Badge } from "@/components/ui/badge";
 import { Award } from "lucide-react";
 import certificateImage from "@/assets/tech-blitz-certificate.jpg";
 import networkSecurityCertificateImage from "@/assets/network-security-ethical-hacking-certificate.png";
-import networkingEthicalHackingCertificateImage from "@/assets/networking-ethical-hacking-certificate.png";
 import softSkillsCertificateImage from "@/assets/soft-skills-certificate.png";
 import quickHealCertificateImage from "@/assets/quick-heal-secure-web-application-certificate.png";
+import cyberArenaCertificateImage from "@/assets/cyber-arena-2026-certificate.png";
 
 const Certifications = () => {
   return (
     <section id="certifications" className="py-20">
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             <span className="text-primary">Certificates</span>
@@ -20,7 +20,38 @@ const Certifications = () => {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto space-y-6">
+        <div className="max-w-[1600px] mx-auto space-y-6">
+          <Card className="p-8 shadow-medium hover:shadow-accent transition-all duration-300 animate-slide-up">
+            <div className="flex items-start gap-4 mb-6">
+              <div className="p-3 bg-primary/10 rounded-lg">
+                <Award className="w-8 h-8 text-primary" />
+              </div>
+              <div className="flex-1">
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <h3 className="text-2xl font-bold">Cyber Arena 2026</h3>
+                  <Badge className="bg-primary/20 text-primary">Certificate of Participation</Badge>
+                </div>
+                <p className="text-muted-foreground mb-4">
+                  Participated in Cyber Arena 2026, organized by Quick Heal Academy and CompTIA at Lovely
+                  Professional University. Competed as part of team Cyber_Pirates and achieved 12th rank.
+                </p>
+                <div className="flex flex-wrap gap-2 mb-6">
+                  <Badge variant="outline">Cybersecurity Competition</Badge>
+                  <Badge variant="outline">Quick Heal Academy</Badge>
+                  <Badge variant="outline">CompTIA</Badge>
+                  <Badge variant="outline">12th Rank</Badge>
+                </div>
+              </div>
+            </div>
+            <div className="rounded-lg overflow-hidden border border-border">
+              <img
+                src={cyberArenaCertificateImage}
+                alt="Cyber Arena 2026 Certificate of Participation"
+                className="w-full h-auto"
+              />
+            </div>
+          </Card>
+
           <Card className="p-8 shadow-medium hover:shadow-accent transition-all duration-300 animate-slide-up">
             <div className="flex items-start gap-4 mb-6">
               <div className="p-3 bg-primary/10 rounded-lg">
@@ -69,36 +100,6 @@ const Certifications = () => {
               <img
                 src={quickHealCertificateImage}
                 alt="Quick Heal Certified Secure Web Application Professional certificate"
-                className="w-full h-auto"
-              />
-            </div>
-          </Card>
-
-          <Card className="p-8 shadow-medium hover:shadow-accent transition-all duration-300 animate-slide-up">
-            <div className="flex items-start gap-4 mb-6">
-              <div className="p-3 bg-primary/10 rounded-lg">
-                <Award className="w-8 h-8 text-primary" />
-              </div>
-              <div className="flex-1">
-                <div className="flex flex-wrap items-center gap-3 mb-3">
-                  <h3 className="text-2xl font-bold">Networking &amp; Ethical Hacking Essentials</h3>
-                  <Badge className="bg-primary/20 text-primary">Certificate</Badge>
-                </div>
-                <p className="text-muted-foreground mb-4">
-                  Certificate of Merit from Lovely Professional University for completing the Network Security &amp;
-                  Ethical Hacking Essentials skill development course with an A grade.
-                </p>
-                <div className="flex flex-wrap gap-2 mb-6">
-                  <Badge variant="outline">Network Security</Badge>
-                  <Badge variant="outline">Ethical Hacking</Badge>
-                  <Badge variant="outline">A Grade</Badge>
-                </div>
-              </div>
-            </div>
-            <div className="rounded-lg overflow-hidden border border-border">
-              <img
-                src={networkingEthicalHackingCertificateImage}
-                alt="Networking and Ethical Hacking Essentials Certificate of Merit"
                 className="w-full h-auto"
               />
             </div>

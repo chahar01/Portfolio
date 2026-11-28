@@ -17,16 +17,16 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 240 10% 15%;
 
-    --primary: 250 70% 58%;
-    --primary-foreground: 0 0% 100%;
-    --primary-light: 250 70% 68%;
+    --primary: 199 89% 48%;
+    --primary-foreground: 210 40% 98%;
+    --primary-light: 199 94% 65%;
     
     --secondary: 240 10% 96%;
     --secondary-foreground: 240 10% 15%;
 
-    --accent: 35 100% 55%;
-    --accent-foreground: 0 0% 100%;
-    --accent-light: 35 100% 65%;
+    --accent: 171 77% 45%;
+    --accent-foreground: 210 40% 98%;
+    --accent-light: 171 77% 55%;
 
     --muted: 240 5% 96%;
     --muted-foreground: 240 4% 46%;
@@ -36,38 +36,38 @@ All colors MUST be HSL.
 
     --border: 240 6% 90%;
     --input: 240 6% 90%;
-    --ring: 250 70% 58%;
+    --ring: 199 89% 48%;
 
     --radius: 1rem;
     
     /* Custom design tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(250 70% 58%), hsl(270 70% 68%));
-    --gradient-accent: linear-gradient(135deg, hsl(35 100% 55%), hsl(45 100% 60%));
-    --shadow-soft: 0 4px 20px -2px hsl(250 70% 58% / 0.1);
-    --shadow-medium: 0 10px 40px -5px hsl(250 70% 58% / 0.15);
-    --shadow-accent: 0 8px 30px -4px hsl(35 100% 55% / 0.2);
+    --gradient-primary: linear-gradient(135deg, hsl(199 89% 48%), hsl(190 95% 52%));
+    --gradient-accent: linear-gradient(135deg, hsl(171 77% 45%), hsl(180 75% 48%));
+    --shadow-soft: 0 4px 20px -2px hsl(199 89% 48% / 0.12);
+    --shadow-medium: 0 10px 40px -5px hsl(199 89% 48% / 0.18);
+    --shadow-accent: 0 8px 30px -4px hsl(171 77% 45% / 0.18);
   }
 }
 
 @layer base {
   .portfolio-theme {
-    --background: 222 47% 7%;
+    --background: 213 50% 7%;
     --foreground: 210 40% 98%;
 
-    --card: 222 38% 12%;
+    --card: 211 37% 14%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222 38% 12%;
+    --popover: 211 37% 14%;
     --popover-foreground: 210 40% 98%;
 
-    --secondary: 222 32% 15%;
+    --secondary: 211 32% 18%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 222 28% 16%;
-    --muted-foreground: 215 20% 75%;
+    --muted: 211 28% 18%;
+    --muted-foreground: 210 20% 76%;
 
-    --border: 222 22% 26%;
-    --input: 222 22% 26%;
+    --border: 205 45% 29%;
+    --input: 205 35% 30%;
   }
 
   * {

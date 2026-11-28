@@ -36,7 +36,7 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-20">
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Skills & <span className="text-primary">Expertise</span>
@@ -46,7 +46,7 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-6 max-w-[1600px] mx-auto">
           {skillCategories.map((skill, index) => (
             <Card 
               key={index} 

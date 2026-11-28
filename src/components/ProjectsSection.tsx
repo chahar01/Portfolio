@@ -78,7 +78,7 @@ const ProjectsSection = () => {
 
   return (
     <section id="projects-section" className="py-20">
-      <div className="container mx-auto px-6">
+      <div className="w-full max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
         <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             My <span className="text-primary">Projects</span>
@@ -88,7 +88,7 @@ const ProjectsSection = () => {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto space-y-8">
+        <div className="max-w-[1600px] mx-auto space-y-8">
           {[...projects].sort((a, b) => b.year - a.year).map((project, idx) => (
             <Card
               key={idx}
