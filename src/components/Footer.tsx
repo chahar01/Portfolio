@@ -18,7 +18,7 @@ const Footer = () => {
               <Github className="w-5 h-5 group-hover:text-primary transition-colors" />
             </a>
             <a
-              href="https://www.linkedin.com/in/rahul-kumar-90a696200"
+              href="https://www.linkedin.com/in/rchahar001/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 bg-background rounded-lg hover:bg-primary/10 transition-colors group"

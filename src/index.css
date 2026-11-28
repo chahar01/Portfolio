@@ -50,6 +50,26 @@ All colors MUST be HSL.
 }
 
 @layer base {
+  .portfolio-theme {
+    --background: 222 47% 7%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 38% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 38% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --secondary: 222 32% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 222 28% 16%;
+    --muted-foreground: 215 20% 75%;
+
+    --border: 222 22% 26%;
+    --input: 222 22% 26%;
+  }
+
   * {
     @apply border-border;
   }

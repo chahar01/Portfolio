@@ -1,49 +1,36 @@
 import { Card } from "@/components/ui/card";
-import { MessageSquare, TrendingUp, Coffee, FileCode, Database, Terminal, Monitor } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Code2, Database, ShieldCheck, Terminal } from "lucide-react";
 
 const Skills = () => {
   const skillCategories = [
     {
-      icon: MessageSquare,
-      title: "Communication Skills",
-      description: "Effective communication and collaboration in team environments",
+      icon: ShieldCheck,
+      title: "Cybersecurity Tools",
+      description: "Security analysis, network monitoring, and web testing tools.",
+      skills: ["Wireshark", "Burp Suite", "Maltego", "Scapy"],
       color: "primary",
     },
     {
-      icon: TrendingUp,
-      title: "Analytical Skills",
-      description: "Strong analytical thinking and problem-solving capabilities",
+      icon: Code2,
+      title: "Programming & Databases",
+      description: "Languages and databases used to build secure applications and tools.",
+      skills: ["Python", "Java", "MySQL", "SQLite"],
       color: "accent",
-    },
-    {
-      icon: Coffee,
-      title: "Programming with Java",
-      description: "Proficient in Java programming and object-oriented development",
-      color: "primary",
-    },
-    {
-      icon: FileCode,
-      title: "Programming with Python",
-      description: "Skilled in Python for scripting, automation, and security tools",
-      color: "accent",
-    },
-    {
-      icon: Database,
-      title: "MySQL (Intermediate)",
-      description: "Intermediate knowledge of MySQL database management and queries",
-      color: "primary",
     },
     {
       icon: Terminal,
-      title: "Linux & Burp Suite",
-      description: "Hands-on experience with Linux systems and web security testing using Burp Suite",
-      color: "accent",
+      title: "Systems & Networking",
+      description: "Foundational systems and networking knowledge for security work.",
+      skills: ["Linux", "Network Security", "Packet Analysis", "ARP Monitoring"],
+      color: "primary",
     },
     {
-      icon: Monitor,
-      title: "Visual Studio & Android Studio",
-      description: "Proficient with Visual Studio and Android Studio for app development",
-      color: "primary",
+      icon: Database,
+      title: "Development Tools",
+      description: "Frameworks and tools used to develop dashboards and applications.",
+      skills: ["Flask", "HTML", "CSS", "Android Studio", "Visual Studio"],
+      color: "accent",
     },
   ];
 
@@ -59,7 +46,7 @@ const Skills = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {skillCategories.map((skill, index) => (
             <Card 
               key={index} 
@@ -70,7 +57,14 @@ const Skills = () => {
                 <skill.icon className={`w-8 h-8 ${skill.color === "primary" ? "text-primary" : "text-accent"}`} />
               </div>
               <h3 className="text-xl font-bold mb-3">{skill.title}</h3>
-              <p className="text-muted-foreground">{skill.description}</p>
+              <p className="text-muted-foreground mb-4">{skill.description}</p>
+              <div className="flex flex-wrap gap-2">
+                {skill.skills.map((item) => (
+                  <Badge key={item} variant="outline" className="border-primary/30 text-primary">
+                    {item}
+                  </Badge>
+                ))}
+              </div>
             </Card>
           ))}
         </div>

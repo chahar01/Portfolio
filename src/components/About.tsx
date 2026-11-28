@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { GraduationCap, Target, Download, MapPin, Calendar, Award } from "lucide-react";
+import { GraduationCap, Target, Download, FileText, MapPin, Calendar, Award } from "lucide-react";
 
 const About = () => {
   const education = [
@@ -37,17 +37,24 @@ const About = () => {
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto mb-6">
             My journey in technology and cyber security
           </p>
-          <Button 
-            asChild 
-            size="lg"
-            className="shadow-lg hover:shadow-xl transition-shadow"
-          >
-            <a href={`${import.meta.env.BASE_URL}Rahul_Kumar_Resume.docx`}
-               download="Rahul_Kumar_Resume.docx">
-              <Download className="w-4 h-4 mr-2" />
-              Download Resume
-            </a>
-          </Button>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Button
+              asChild
+              size="lg"
+              className="shadow-lg hover:shadow-xl transition-shadow"
+            >
+              <a href={`${import.meta.env.BASE_URL}Rahul_Kumar_Resume.pdf`} download="Rahul_Kumar_Resume.pdf">
+                <Download className="w-4 h-4 mr-2" />
+                Download PDF
+              </a>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <a href={`${import.meta.env.BASE_URL}Rahul_Kumar_Resume.docx`} download="Rahul_Kumar_Resume.docx">
+                <FileText className="w-4 h-4 mr-2" />
+                Download DOCX
+              </a>
+            </Button>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">

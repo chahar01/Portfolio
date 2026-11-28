@@ -6,18 +6,24 @@ import ProjectsSection from "@/components/ProjectsSection";
 import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import networkNodesBackground from "@/assets/network-nodes-background.png";
 
 const Index = () => {
   return (
-    <div className="min-h-screen">
+    <div
+      className="portfolio-theme min-h-screen bg-fixed bg-cover bg-center"
+      style={{ backgroundImage: `url(${networkNodesBackground})` }}
+    >
       <Navigation />
       <Hero />
-      <About />
-      <Skills />
-      <ProjectsSection />
-      <Certifications />
-      <Contact />
-      <Footer />
+      <div className="bg-slate-950/80 backdrop-blur-sm">
+        <About />
+        <Skills />
+        <ProjectsSection />
+        <Certifications />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   );
 };

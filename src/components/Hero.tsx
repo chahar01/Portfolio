@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import profileImage from "@/assets/Rahul.jpg";
+import networkNodesBackground from "@/assets/network-nodes-background.png";
 const Hero = () => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -8,12 +9,19 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/5 via-background to-accent/5 relative overflow-hidden">
+    <section id="home" className="min-h-screen flex items-center justify-center bg-slate-950 text-white relative overflow-hidden">
+      <img
+        src={networkNodesBackground}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover opacity-70"
+      />
+      <div className="absolute inset-0 bg-slate-950/35" />
       {/* Decorative shapes */}
       <div className="absolute top-20 right-20 w-32 h-32 bg-accent/20 rounded-full blur-3xl animate-float"></div>
       <div className="absolute bottom-20 left-20 w-40 h-40 bg-primary/20 rounded-full blur-3xl animate-float" style={{ animationDelay: "1s" }}></div>
       
-      <div className="container mx-auto px-6 py-20">
+      <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-fade-in">
             <div className="inline-block">
@@ -23,7 +31,7 @@ const Hero = () => {
               Rahul Kumar
               <span className="block text-primary mt-2">Cyber Security Analyst</span>
             </h1>
-            <p className="text-lg text-muted-foreground max-w-xl">
+            <p className="text-lg text-slate-200 max-w-xl">
               Currently pursuing MCA (Hons) in Cyber Security at Lovely Professional University, Punjab. 
               Passionate about digital security and building a career in protecting the digital world.
             </p>
@@ -32,27 +40,33 @@ const Hero = () => {
                 Contact Me <ArrowRight className="ml-2" />
               </Button>
               <Button variant="outline" size="lg" asChild>
-                <a href="https://www.linkedin.com/in/rahul-kumar-90a696200" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/rchahar001/" target="_blank" rel="noopener noreferrer">
                   <Linkedin className="mr-2" /> LinkedIn
+                </a>
+              </Button>
+              <Button variant="outline" size="lg" asChild>
+                <a href="https://github.com/chahar01" target="_blank" rel="noopener noreferrer">
+                  <Github className="mr-2" /> View GitHub
                 </a>
               </Button>
             </div>
             <div className="flex gap-4 pt-4">
-              <a href="https://github.com/chahar01" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://github.com/chahar01" target="_blank" rel="noopener noreferrer" className="text-slate-300 hover:text-primary transition-colors">
                 <Github className="w-6 h-6" />
               </a>
-              <a href="mailto:rahulsingh25chahar@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="mailto:rahulsingh25chahar@gmail.com" className="text-slate-300 hover:text-primary transition-colors">
                 <Mail className="w-6 h-6" />
               </a>
-              <a href="https://www.linkedin.com/in/rahul-kumar-90a696200" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href="https://www.linkedin.com/in/rchahar001/" target="_blank" rel="noopener noreferrer" className="text-slate-300 hover:text-primary transition-colors">
                 <Linkedin className="w-6 h-6" />
               </a>
             </div>
           </div>
           
           <div className="relative animate-slide-up">
+            <div className="absolute inset-10 rounded-full bg-gradient-primary opacity-40 blur-3xl" />
             <div className="relative z-10">
-              <div className="w-full max-w-md mx-auto aspect-square rounded-full overflow-hidden border-8 border-background shadow-medium bg-gradient-primary p-2 flex items-center justify-center">
+              <div className="w-full max-w-md mx-auto aspect-square rounded-full overflow-hidden border-4 border-primary/90 shadow-medium flex items-center justify-center">
                 <img 
                   src={profileImage} 
                   alt="Rahul Kumar - Cyber Security Analyst" 
@@ -60,9 +74,6 @@ const Hero = () => {
                 />
               </div>
             </div>
-            {/* Decorative elements */}
-            <div className="absolute -top-6 -right-6 w-24 h-24 bg-accent rounded-2xl rotate-12 opacity-80 animate-float"></div>
-            <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-primary rounded-full opacity-20 animate-float" style={{ animationDelay: "0.5s" }}></div>
           </div>
         </div>
       </div>

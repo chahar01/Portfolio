@@ -46,7 +46,7 @@ const Navigation = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-foreground hover:text-primary transition-colors font-medium"
+                className={`${isScrolled ? "text-foreground" : "text-white"} hover:text-primary transition-colors font-medium`}
               >
                 {item.label}
               </button>
@@ -58,7 +58,7 @@ const Navigation = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2"
+            className={`md:hidden p-2 ${isScrolled ? "text-foreground" : "text-white"}`}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X /> : <Menu />}
@@ -67,7 +67,7 @@ const Navigation = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 space-y-4 animate-fade-in">
+          <div className="md:hidden py-4 space-y-4 animate-fade-in bg-background/95 backdrop-blur-md rounded-b-lg">
             {navItems.map((item) => (
               <button
                 key={item.id}

@@ -112,7 +112,7 @@ const Contact = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      url: "https://www.linkedin.com/in/rahul-kumar-90a696200",
+      url: "https://www.linkedin.com/in/rchahar001/",
       color: "accent",
     },
   ];
